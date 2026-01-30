@@ -1,0 +1,93 @@
+import java.util.Scanner;
+
+final class MAIN {
+    void main() {
+         //problem 3
+
+        float width=4.5f;
+        float height=7.9f;
+        System.out.print("Area is: ");
+        System.out.println(width*height);
+        System.out.print("Perimetr is: "); System.out.println(2*(width+height));
+
+        //problem 4
+
+        float radius;
+        float lenght;
+        double Pi=3.1459;
+        Scanner input = new Scanner(System.in);
+        System.out.print("Enter the radius and lenght: ");
+        radius= input.nextFloat();
+        lenght=input.nextFloat();
+        System.out.println("The area is "+ radius*radius*Pi);
+        System.out.println("The volume is "+ radius*radius*Pi*lenght);
+
+        // problem 5
+
+        double lenght1;
+        double height1;
+        System.out.print("Enter lenght of the sides and height of the Equilateral triangle ");
+        lenght1=input.nextDouble();
+        height1=input.nextDouble();
+        double area= (Math.sqrt(3)/4)*lenght1*lenght1;
+        System.out.println("the area is "+ area);
+        double volume= area*height1;
+        System.out.println("the volume is "+ volume);
+
+        // problem 6
+
+        double cost;
+        System.out.println("enter the price of meal ");
+        cost=input.nextDouble();
+        double tax= cost*0.10;
+        double tip= cost*0.18;
+        double grand= cost+tax+tip;
+        System.out.println("Tax amount: "+ tax);
+        System.out.println("Tip amount: "+ tip);
+        System.out.println("Grand total: "+ grand);
+
+        // problem 7
+
+        double distance, miles, price;
+        System.out.println("enter driving distance: "); distance =input.nextDouble();
+        System.out.println("enter miles per gallon: "); miles= input.nextDouble();
+        System.out.println("enter price per gallon: "); price=input.nextDouble();
+        double costdr=(distance/miles)*price;
+        System.out.println("The cost of driving is: "+ costdr);
+
+        // problem 8
+
+        int a;
+        System.out.println("enter 4-digit number");
+        a = input.nextInt();
+        int sum=0;
+        for(; a !=0; a/=10){
+            sum+=a%10;
+        }
+        System.out.println("Sum="+ sum);
+
+        // problem 9
+
+        System.out.print("Enter the first integer: ");
+        int num1 = input.nextInt();
+
+        System.out.print("Enter the second integer: ");
+        int num2 = input.nextInt();
+
+        System.out.print("Enter the third integer: ");
+        int num3 = input.nextInt();
+
+
+        int min = Math.min(Math.min(num1, num2), num3);
+        int max = Math.max(Math.max(num1, num2), num3);
+
+
+        int middle = num1 + num2 + num3 - min - max;
+
+
+        System.out.println("Sorted order: " + min + ", " + middle + ", " + max);
+
+
+
+    }
+}
